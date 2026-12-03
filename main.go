@@ -2,6 +2,7 @@ package main
 
 import "github.com/jake-abed/aoc-2026/day1"
 import "github.com/jake-abed/aoc-2026/day2"
+import "github.com/jake-abed/aoc-2026/day3"
 
 import "fmt"
 
@@ -13,4 +14,8 @@ func main() {
 	day2Part1, day2Part2 := day2.Solve(day2.ParseInput())
 
 	fmt.Println(day2Part1, day2Part2)
+
+	day3Parsed := day3.ParseInput()
+
+	fmt.Println(day3Parsed)
 }
