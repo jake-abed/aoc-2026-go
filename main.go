@@ -15,7 +15,7 @@ func main() {
 
 	fmt.Println(day2Part1, day2Part2)
 
-	day3Parsed := day3.ParseInput()
+	day3Part1, day3Part2 := day3.Solve(day3.ParseInput())
 
-	fmt.Println(day3Parsed)
+	fmt.Println(day3Part1, day3Part2)
 }
