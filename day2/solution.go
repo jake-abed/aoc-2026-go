@@ -5,15 +5,35 @@ import (
 	"strings"
 )
 
-func ParseInput() []string {
+func ParseInput() []rune {
 	data, err := os.ReadFile("./day2/input.txt")
 	if err != nil {
 		panic(err)
 	}
-	
-	rawInput := string(data)
 
-	parsed := strings.Split(rawInput, "\n")
+	trimmed := strings.TrimSpace(string(data))
+	return []rune(trimmed)
+}
 
-	return parsed[0:len(parsed) - 1]
+func SolutionPart1(input []rune) int64 {
+	sequence := []rune("roygbv")
+	steps := 0
+	position := 0
+
+	for _, move := range input {
+		for {
+			position += 1
+			steps += 1
+
+			if position == len(sequence) {
+				position = 0
+			}
+
+			if sequence[position] == move {
+				break
+			}
+		}
+	}
+
+	return int64(steps)
 }
